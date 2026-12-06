@@ -8,7 +8,7 @@ const PRODUCTS = [
     delivery: 'Entrega digital inmediata',
     shortDesc: 'Protección en tiempo real contra ransomware, virus y enlaces maliciosos para hasta 3 dispositivos.',
     fullDesc: 'Incluye licencia digital original por 12 meses para Windows, macOS o Android. Escudo web, protección bancaria y actualizaciones automáticas sin ralentizar tu equipo.',
-    icon: `<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg>`
+    image: 'images/antivirus.jpg'
   },
   {
     id: 'vpn-privada',
@@ -19,7 +19,7 @@ const PRODUCTS = [
     delivery: 'Entrega digital inmediata',
     shortDesc: 'Navega con cifrado de grado bancario en redes Wi-Fi públicas desde celular o computadora.',
     fullDesc: 'Suscripción anual con política estricta de cero registros, servidores de alta velocidad y soporte simultáneo para 5 dispositivos (PC, Mac, iOS y Android).',
-    icon: `<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>`
+    image: 'images/vpn.jpg'
   },
   {
     id: 'office-pro',
@@ -30,7 +30,7 @@ const PRODUCTS = [
     delivery: 'Entrega digital inmediata',
     shortDesc: 'Activación digital permanente para documentos, hojas de cálculo y presentaciones.',
     fullDesc: 'Clave de producto verificada con guía paso a paso de descarga e instalación oficial. Ideal para estudiantes, oficina y trabajo remoto.',
-    icon: `<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg>`
+    image: 'images/office.jpg'
   },
   {
     id: 'cloud-backup',
@@ -41,7 +41,7 @@ const PRODUCTS = [
     delivery: 'Activación en 10 min',
     shortDesc: 'Copia de seguridad automática y cifrada para fotos, documentos y proyectos importantes.',
     fullDesc: 'Plan anual de 1 TB con sincronización automática desde PC y smartphone, historial de versiones y recuperación ante fallos del disco duro.',
-    icon: `<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 10h-1.26A8 8 0 1 0 9 20h9a5 5 0 0 0 0-10z"/></svg>`
+    image: 'images/cloud.jpg'
   },
   {
     id: 'mantenimiento-pc',
@@ -52,7 +52,7 @@ const PRODUCTS = [
     delivery: 'Servicio garantizado',
     shortDesc: 'Limpieza interna profunda, cambio de pasta térmica y reducción de temperatura.',
     fullDesc: 'Evita sobrecalentamientos y apagados repentinos. Incluye limpieza de ventiladores, disipadores, puertos y revisión de estado de disco y memoria.',
-    icon: `<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg>`
+    image: 'images/repair.jpg'
   },
   {
     id: 'formateo-optimizacion',
@@ -63,7 +63,7 @@ const PRODUCTS = [
     delivery: 'Entrega el mismo día',
     shortDesc: 'Instalación limpia del sistema operativo, drivers actualizados y respaldo seguro de datos.',
     fullDesc: 'Dejamos tu computadora como nueva: respaldo previo de archivos, instalación limpia, controladores oficiales y programas esenciales configurados.',
-    icon: `<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>`
+    image: 'images/os-opt.jpg'
   },
   {
     id: 'auditoria-seguridad',
@@ -74,7 +74,7 @@ const PRODUCTS = [
     delivery: 'Sesión 1 a 1',
     shortDesc: 'Revisión completa de contraseñas, verificación en dos pasos y seguridad de tu red Wi-Fi.',
     fullDesc: 'Evaluamos posibles filtraciones de tus correos, configuramos gestores de contraseñas, 2FA y blindamos tu router doméstico contra intrusos.',
-    icon: `<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg>`
+    image: 'images/vpn.jpg'
   },
   {
     id: 'soporte-remoto',
@@ -85,7 +85,7 @@ const PRODUCTS = [
     delivery: 'Atención en minutos',
     shortDesc: 'Resolvemos errores de sistema, lentitud, impresoras o configuración de software a distancia.',
     fullDesc: 'Sesión remota segura de hasta 45 minutos para diagnosticar y solucionar fallos en Windows, macOS o configuración de aplicaciones móviles.',
-    icon: `<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>`
+    image: 'images/os-opt.jpg'
   }
 ];
 
@@ -201,8 +201,10 @@ function renderProducts() {
       (product) => `
       <article class="product-card" data-id="${product.id}">
         <div class="product-top">
-          <div class="product-icon-wrap" aria-hidden="true">${product.icon}</div>
           <span class="product-category">${product.categoryLabel}</span>
+        </div>
+        <div class="product-image-box">
+          <img src="${product.image}" alt="${product.title}" loading="lazy" />
         </div>
         <h3 class="product-title">${product.title}</h3>
         <p class="product-desc">${product.shortDesc}</p>
@@ -359,8 +361,10 @@ function openProductDetail(productId) {
 
   detailContent.innerHTML = `
     <div class="product-top" style="margin-bottom: 0.75rem;">
-      <div class="product-icon-wrap" aria-hidden="true">${product.icon}</div>
       <span class="product-category">${product.categoryLabel}</span>
+    </div>
+    <div class="product-image-box modal-image-box">
+      <img src="${product.image}" alt="${product.title}" />
     </div>
     <h2 id="detailTitle" style="margin-bottom: 0.5rem;">${product.title}</h2>
     <p class="product-meta" style="margin-bottom: 0.85rem;">${product.delivery}</p>
